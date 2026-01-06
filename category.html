@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categories - Master Your Money</title>
+    <link rel="stylesheet" href="styles/category_style.css">
+    
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <button class="back-btn" id="backBtn">
+                <i class="fas fa-arrow-left"></i>
+                <span>Back</span>
+            </button>
+            <h1 class="page-title">Categories</h1>
+            <div style="width: 80px;"></div> <!-- Spacer for alignment -->
+        </div>
+        
+        <p class="page-subtitle">Manage Spending<br>Track your limits across different categories.</p>
+        
+        <div class="divider"></div>
+        
+        <div class="categories-list" id="categoriesList">
+            <!-- Category cards will be generated here -->
+        </div>
+        
+        <button class="add-new-btn" id="addNewBtn">
+            <i class="fas fa-plus"></i>
+            <span>+ Add New</span>
+        </button>
+    </div>
+    
+    <!-- Modal for adding/editing categories -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal">
+            <h2 class="modal-title" id="modalTitle">Add New Category</h2>
+            <form class="modal-form" id="categoryForm">
+                <div class="form-group">
+                    <label for="categoryName" class="form-label">Category Name</label>
+                    <input type="text" id="categoryName" class="form-input" placeholder="e.g., Groceries, Entertainment" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="categoryIcon" class="form-label">Icon</label>
+                    <select id="categoryIcon" class="form-input" required>
+                        <option value="food">Food & Dining</option>
+                        <option value="rent">Rent & Mortgage</option>
+                        <option value="fun">Entertainment</option>
+                        <option value="transport">Transportation</option>
+                        <option value="utilities">Utilities</option>
+                        <option value="education">Education</option>
+                        <option value="shopping">Shopping</option>
+                        <option value="health">Health & Fitness</option>
+                        <option value="travel">Travel</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="categoryLimit" class="form-label">Monthly Limit ($)</label>
+                    <input type="number" id="categoryLimit" class="form-input" placeholder="500" min="0" step="10" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="categorySpent" class="form-label">Amount Spent ($)</label>
+                    <input type="number" id="categorySpent" class="form-input" placeholder="0" min="0" step="1">
+                    <small style="color: #64748b; margin-top: 0.25rem;">Leave empty if not spent yet</small>
+                </div>
+                
+                <div class="form-actions">
+                    <button type="button" class="btn btn-cancel" id="cancelBtn">Cancel</button>
+                    <button type="submit" class="btn btn-save" id="saveBtn">Save Category</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="scripts/category_script.js"></script>
+</body>
+</html>
+

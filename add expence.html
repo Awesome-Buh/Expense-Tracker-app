@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker - Add Expense</title>
+    <link rel="stylesheet" href="styles/expense_style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="part">
+            <p id="quit">✕</p>
+            <div>
+            <h1>Add Expense</h1>
+            <div class="subtitle">Track your spending easily</div>
+          </div>
+          <p id="reset">Reset</p>
+         </div>
+        </div>
+        
+        <div class="content">
+            <div class="total-amount">
+                <div class="total-label">Total Amount (<b>FCFA)</b></div>
+                <div class="total-value" id="totalAmount">0.00</div> 
+            </div>
+
+            
+            <div class="section">
+                <div class="section-title">
+                    <i class="fas fa-tags"></i> Category
+                </div>
+                <div id="display">
+                <div class="categories">
+                    <div class="category-item good" data-category="good">
+                        food
+                    </div>
+                    <div class="category-item transport" data-category="transport">
+                        Transport
+                    </div>
+                    <div class="category-item shopping" data-category="shopping">
+                        Shopping
+                    </div>
+                    <div class="category-item bills" data-category="bills">
+                        Bills
+                    </div>
+                </div>
+                <p id="view">view all</p>
+                </div>
+            </div>
+            
+            <div class="section">
+    <div class="section-title">
+        <i class="fas fa-calendar-alt"></i> Date
+    </div>
+    <div class="date-options">
+        <div>
+            <input type="date" class="date-input" id="dateInput" value="<?php echo date('Y-m-d'); ?>">
+        </div>
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">
+        <i class="fas fa-money-bill-wave"></i> Amount
+    </div>
+    <input type="number" class="amount-input" placeholder="Enter amount in FCFA" id="amountInput" step="0.01" min="0">
+</div>
+
+            
+            <div class="section">
+                <div class="section-title">
+                    <i class="fas fa-file-alt"></i> Description
+                </div>
+                <input type="text" class="description-input" placeholder="What is this expense for?" id="description">
+            </div>
+            
+            <div class="section">
+                <div class="section-title">
+
+            
+            <button class="save-button" id="saveButton">
+                Save Expense
+            </button>
+        </div>
+    </div>
+
+    <script src="scripts/expense_script.js"></script>
+</body>
+</html>

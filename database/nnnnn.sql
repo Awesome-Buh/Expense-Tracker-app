@@ -1,0 +1,8 @@
+DELETE FROM users
+WHERE id = 31;
+DELETE FROM users
+WHERE id = 32;
+DELETE FROM users
+WHERE id = 33;
+DELETE FROM users
+WHERE id = 34;

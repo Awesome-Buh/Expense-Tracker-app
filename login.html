@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Master Your Money - Login</title>
+    <link rel="stylesheet" href="styles/login_style.css" />
+  </head>
+  <body>
+    
+    <div class="container">
+      <!-- Left Section with branding -->
+      <section class="left-section">
+        <div class="image-placeholder">
+          <!-- Space for your image - replace with actual image -->
+          <img src="logos/account_balance_wallet.svg" />
+        </div>
+
+        <h1 class="logo">Master Your Money</h1>
+        <p class="tagline">Track expenses effortlessly.</p>
+      </section>
+
+      <!-- Right Section with login form -->
+      <section class="right-section">
+        <div class="login-header">
+          <h2 class="login-title">Welcome Back</h2>
+          <p>Log in to continue managing your finances</p>
+        </div>
+
+        <div class="auth-options">
+          <button class="auth-btn active" id="loginBtn">Log In</button>
+          <button class="auth-btn" id="signupBtn">Sign Up</button>
+        </div>
+
+        <div class="success-message" id="successMessage">
+          Login successful! Redirecting to dashboard...
+        </div>
+
+        <div class="form-container">
+          <form id="loginForm">
+            <div class="form-group">
+              <label for="username" class="form-label">Username</label>
+              <input
+                type="username"
+                id="username"
+                class="form-input"
+                placeholder="Enter your Username"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label">Email</label>
+              <input
+                type="email"
+                id="email"
+                class="form-input"
+                placeholder="Enter your email"
+                required
+              />
+              <div class="form-error" id="emailError">
+                Please enter a valid email address
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="password" class="form-label">Password</label>
+              <input
+                type="password"
+                id="password"
+                class="form-input"
+                placeholder="Enter your password"
+                required
+              />
+              <div class="form-error" id="passwordError">
+                Password must be at least 6 characters
+              </div>
+              <a href="#" class="forgot-password">Forgot Password?</a>
+            </div>
+
+            <button type="submit" class="login-btn" id="submitBtn">
+              <span id="btnText">Log In</span>
+              <i class="fas fa-arrow-right"></i>
+            </button>
+          </form>
+
+          <div class="divider">
+            <span class="divider-text">OR</span>
+          </div>
+
+          <div class="success-message" id="successMessage">
+            <i class="fas fa-check-circle"></i>
+            <span id="successText">Login successful!</span>
+          </div>
+
+          <div class="error-message" id="errorMessage">
+            <i class="fas fa-exclamation-circle"></i>
+            <span id="errorText">Error message</span>
+          </div>
+
+          <button class="google-btn" id="googleLogin">
+            <div class="google-icon"></div>
+            <span
+              ><img class="google-icon" src="logos/google_logo.png" />Continue
+              with Google</span
+            >
+          </button>
+
+          <div class="terms">
+            By continuing, you agree to our <a href="#">Terms of Service</a> and
+            <a href="#">Privacy Policy</a>.
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="scripts/login_script.js"></script>
+    <!--<script src="scripts/newscript.js"></script>-->
+  </body>
+</html>

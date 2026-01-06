@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Finance Dashboard</title>
+    <link rel="stylesheet" href="styles/style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2 class="logo">FinTrack</h2>
+      <nav>
+        <a class="active">Dashboard</a>
+        <a>Wallet</a>
+        <a href="add expence.html">Add Expense</a>
+        <a href="income.html">Add Income</a>
+        <a>Analytics</a>
+        <a>Profile</a>
+      </nav>
+    </aside>
+    <!-- Main Content -->
+    <main class="main">
+      <!-- Header -->
+      <header class="header">
+        <div>
+          <h3>Good Morning,</h3>
+          <h2>Alex Johnson</h2>
+        </div>
+        <img src="logo/IMG-20250402-WA0177.jpg" class="avatar" />
+      </header>
+
+      <!-- Balance Card -->
+      <section class="balance-card">
+        <div>
+          <p>Total Balance</p>
+          <h1 id="totalBalance">$12,450.00</h1>
+          <span class="trend" id="percentage">+15% this month</span>
+        </div>
+        <div class="card-chip">**** 4582</div>
+      </section>
+
+      <!-- Stats -->
+      <section class="stats">
+        <div class="stat income">
+          <p>Income</p>
+          <h3 id="incomeAmount">$2,500</h3>
+        </div>
+        <div class="stat expense">
+          <p>Expenses</p>
+          <h3 id="expenseAmount">$1,100</h3>
+        </div>
+      </section>
+
+      <!-- Analytics -->
+      <section class="analytics">
+        <div class="analytics-header">
+          <h3>Analytics</h3>
+          <div class="tabs">
+            <button class="tab active" data-range="Week">Week</button>
+            <button class="tab" data-range="month">Month</button>
+            <button class="tab" data-range="year">Year</button>
+          </div>
+        </div>
+        <div class="chart-placeholder" id="analyticsOutput">Select a range</div>
+      </section>
+
+      <!-- Transactions -->
+      <section class="transactions">
+        <h3>Recent Transactions</h3>
+        <table>
+          <tr>
+            <th>Name</th>
+            <th>Date</th>
+            <th>Amount</th>
+          </tr>
+          <tbody id="transactionList"></tbody>
+        </table>
+      </section>
+    </main>
+    <script src="scripts/script.js"></script>
+  </body>
+</html>
